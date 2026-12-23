@@ -621,7 +621,7 @@ MonoBehaviour:
   rainStopsAt: 4
   nightTint: {r: 0.72, g: 0.78, b: 0.92, a: 1}
   music: {fileID: 8300000, guid: c0164b79f25e467eb0edf77c64d5d8c3, type: 3}
-  musicVolume: 0.34
+  musicVolume: 0.42
   slate: {fileID: 1266639019}
   thirdTint: {r: 0.21, g: 0.25, b: 0.33, a: 1}
   firstTint: {r: 0.33, g: 0.26, b: 0.24, a: 1}
@@ -698,7 +698,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UpTogether::UpTogether.Rain
   cam: {fileID: 1222438019}
   above: 0.6
-  volume: 0.24
+  volume: 0.12
 --- !u!199 &738004588
 ParticleSystemRenderer:
   serializedVersion: 7
